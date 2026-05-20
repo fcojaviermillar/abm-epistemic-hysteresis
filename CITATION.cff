@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+type: software
+title: "abm_v1_colab: Agent-Based Model of Epistemic Hysteresis"
+abstract: >
+  Agent-based model implementing the dispositional-dynamic framework
+  of epistemic hysteresis. The model connects the NFCC–NFC–IH triad
+  and mindware to the bifurcation parameters of a cusp catastrophe,
+  generating predictions about belief polarization and asymmetric
+  threshold dynamics under sustained disconfirmatory evidence.
+  Includes Monte Carlo replication (N=50), Sobol sensitivity analysis
+  (N=1024, 7 parameters), cusp equilibrium surface, and topological
+  robustness tests (Erdős-Rényi, Holme-Kim, Watts-Strogatz).
+authors:
+  - family-names: Millar
+    given-names: Francisco Javier
+    affiliation: "Universidad SEK, Facultad de Ciencias Sociales y Humanidades"
+    country: CL
+  - family-names: Contreras
+    given-names: G.
+    affiliation: "Universidad SEK, Facultad de Ciencias Sociales y Humanidades"
+    country: CL
+version: "1.0.0"
+date-released: "2026-05-20"
+license: MIT
+repository-code: "https://github.com/fcojaviermillar/abm-epistemic-hysteresis"
+keywords:
+  - agent-based model
+  - epistemic hysteresis
+  - cusp catastrophe
+  - belief dynamics
+  - metacognition
+  - intellectual humility
+  - need for cognitive closure
+  - Sobol sensitivity analysis
+  - polarization
+  - computational psychology
